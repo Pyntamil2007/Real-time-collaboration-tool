@@ -1,0 +1,15 @@
+PROJECT NAME   : REAL-TIME COLLABORATION TOOL
+
+NAME           : PYNTAMILSELVI M
+
+INTERN ID      : CT04DH1136
+
+COMPANY NAME   : CODTECH IT SOLUTIONS
+
+MENTOR         : NEELA SANTHOSH KUMAR
+
+DOMAIN         : SOFTWARE DEVELOPMENT
+
+DURATION       : 4 WEEKS
+
+OUTPUT         :<img width="1920" height="1080" alt="Screenshot 2025-08-05 184251" src="https://github.com/user-attachments/assets/02e280d7-995c-4ccd-8eb6-2f80972d8bd1" />
